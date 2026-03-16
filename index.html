@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+
+</head>
+
+<body>
+    <!--NAV BAR + MODAL + DROPDOWN -->
+        <header
+        <nav class="navbar bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img src="https://imgs.search.brave.com/dj5Cnlai9XNFvBjopGg5mtmCX13Tj50nrWRxaafe5zU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/ZG93bmxvYWQub3Jn/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDE3/LzA0L2luc3RhZ3Jh/bS1sb2dvLTIucG5n" alt="Logo" width="30" height="24" class="d-inline-block align-text-top">
+                    Instagram
+                </a>
+            </div>
+        </nav>
+
+
+       
+
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Create a new post</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+
+                    <div class="modal-body">
+                            <form>
+                            <div class="mb-3">
+                                <label for="recipient-name" class="col-form-label">Caption:</label>
+                                <input type="text" class="form-control" id="recipient-name">
+                            </div>
+                    </div>
+                        
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-primary">Publish</button>
+                    </div>
+                </div>
+         </div>
+        </div>
+
+        
+        
+
+        <div class="btn-group">
+
+        
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal" data-bs-whatever="@mdo">Create a new post</button>
+            <button type="button" class="btn btn-danger dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false" style="background-color: #6c757d; border: none; border-radius: 6px; padding: 6px 10px; display: flex; align-items: center; gap: 6px;">
+                <i class="fas fa-cog" style="color: white; font-size: 14px;"></i>
+
+            </button>
+            
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Profile</a></li>
+                <li><a class="dropdown-item" href="#">Accesibility</a></li>
+                <li><a class="dropdown-item" href="#">Privacy and Data</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#">Log out</a></li>
+            </ul>
+            
+        </div>
+        
+        </header>
+
+    
+
+<!--CAMBIO DE VISTA - GRID A COLUMN -->
+<div class="btn-group">
+    <button class="btn btn-primary" onclick="document.getElementById('feed').className = 'row row-cols-3'">
+        <i class="fas fa-th"></i>
+        
+    </button>
+
+    <button class="btn btn-secondary" onclick="document.getElementById('feed').className = 'row row-cols-1'">
+        <i class="fas fa-list"></i>
+    </button>
+
+</div>
+
+
+<div class="container">
+    <div class="row row-cols-3" id="feed">
+
+<!--FOTOS Y ATRIBUTOS -->
+        <div class="col">
+            <div class="card">
+                <img src="https://imgs.search.brave.com/7CO7JkXOyz76xXdnG7qx8ofbv5D5ZsuI9Nr7w77zgCQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cm9zc29jb3JzYS5j/b20vd3AtY29udGVu/dC91cGxvYWRzLzIw/MjUvMDcvRmVycmFy/aV9GNDAtMzEtNzY4/eDUxMy5qcGc" class="card-img-top">
+                <div class="card-body">
+                    <p><strong>2120 Likes</strong></p>
+                    <p>This is an example of a very good photo</p>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col">
+            <div class="card">
+                <img src="https://imgs.search.brave.com/EvVtQEmPeO31Axv_lxdpPSCbYqr4ypIc35N3NcKHkT4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvOTMy/MTg3ODI0L3Bob3Rv/L2xhbWJvcmdoaW5p/LWF2ZW50YWRvci1v/cmFuZ2UtbmlnaHQt/b24tdGhlLXN0cmVl/dHMtY2l0eS1wYXJr/aW5nLXBsYWNlLXJ1/c3NpYS1zYWludC1w/ZXRlcnNidXJnLmpw/Zz9zPTYxMng2MTIm/dz0wJms9MjAmYz1M/TGpZUTlhRnBHQy1G/MWhXcTVsYUpFcmxJ/ZHUtWXItcGlLckhz/XzhNX25vPQ" class="card-img-top">
+                <div class="card-body">
+                    <p><strong>3052 Likes</strong></p>
+                    <p>This is an example of a very good photo</p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="col">
+            <div class="card">
+                <img src="https://imgs.search.brave.com/-siTXinMza2ag8jRF41tfRwJJW0C7BOa3txGiLCeWT4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93ZWJz/aXRlLWltYWdlcy5t/Y2xhcmVuLmNvbS8x/OTU3L21jbGFyZW4t/d29ybGQtb2YtbWNs/YXJlbi13YWxscGFw/ZXJzLTYwMGx0LXNw/aWRlci1nYWxsZXJ5/LTQuanBn" class="card-img-top">
+                <div class="card-body">
+                    <p><strong>4563 Likes</strong></p>
+                    <p>This is an example of a very good photo</p>
+                </div>
+            </div>
+        </div>
+
+       
+        <div class="col">
+            <div class="card">
+                <img src="https://imgs.search.brave.com/arb4jwo32mAZU4x1K5oKfqORmsi5QOZde12r4E-dC9o/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/YWxhaW5jbGFzcy5j/b20vd3AtY29udGVu/dC91cGxvYWRzLzIw/MTcvMDcvMjMtTFlL/QU4tSFlQRVItUkVE/LmpwZw" class="card-img-top">
+                <div class="card-body">
+                    <p><strong>5987 Likes</strong></p>
+                    <p>This is an example of a very good photo</p>
+                </div>
+            </div>
+        </div>
+
+       
+        <div class="col">
+            <div class="card">
+                <img src="https://imgs.search.brave.com/hqLrMI9hOsBT80PdSjbaEHC9-IwHiH2LopGqhZzDYFM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9oaXBz/LmhlYXJzdGFwcHMu/Y29tL2htZy1wcm9k/L2ltYWdlcy8yMDI0/LWFzdG9uLW1hcnRp/bi1kYjEyLTEwMi02/NDZlMWQ1YTEyMWVi/LmpwZz9jcm9wPTF4/dzoxeGg7Y2VudGVy/LHRvcA" class="card-img-top">
+                <div class="card-body">
+                    <p><strong>1269 Likes</strong></p>
+                    <p>This is an example of a very good photo</p>
+                </div>
+            </div>
+        </div>
+
+       
+        <div class="col">
+            <div class="card">
+                <img src="https://imgs.search.brave.com/dkP3I7ZPY-pzP3ClPTeR9v7TE75Z1fjfPQRfKi6Aq64/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9oaXBz/LmhlYXJzdGFwcHMu/Y29tL2htZy1wcm9k/L2ltYWdlcy8yMDEy/LWxleHVzLWxmYS1s/ZmEtcmVkLXJvY2tz/LTE3LTQ0MzY1LTY2/MzNmMGUyN2Y2M2Mu/anBlZz9jcm9wPTF4/dzowLjkxNjY2NjY2/NjY2NjY2NjZ4aDtj/ZW50ZXIsdG9wJnJl/c2l6ZT05ODA6Kg" class="card-img-top">
+                <div class="card-body">
+                    <p><strong>9856 Likes</strong></p>
+                    <p>This is an example of a very good photo</p>
+                </div>
+            </div>
+        </div>
+
+      
+        <div class="col">
+            <div class="card">
+                <img src="https://imgs.search.brave.com/GJoL1Lrfg6qAO0utZsgxylm0F_Mu2qhhh6xuCwggcSU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9oaXBz/LmhlYXJzdGFwcHMu/Y29tL2htZy1wcm9k/L2ltYWdlcy8yMDI1/LW1hc2VyYXRpLWdy/YW50dXJpc21vLXBy/LTExMy02NzYyY2Rh/YTRhODNiLmpwZz9j/cm9wPTAuNjAyeHc6/MC4yNjh4aDswLjMy/NXh3LDAuNDUzeGg" class="card-img-top">
+                <div class="card-body">
+                    <p><strong>3689 Likes</strong></p>
+                    <p>This is an example of a very good photo</p>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col">
+            <div class="card">
+                <img src="https://imgs.search.brave.com/C9xr3NEk5hOq0oR0I29ap14Zb-0rZ7iwWDyBNmemYKc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9oYWdl/cnR5LW1lZGlhLXBy/b2QuaW1naXgubmV0/LzIwMjQvMTAvMjAw/NS1tZXJjZWRlcy1i/ZW56LXNsci1tY2xh/cmVuLTMuanBlZz9h/dXRvPWZvcm1hdCxj/b21wcmVzcyZpeGxp/Yj1waHAtMy4zLjA" class="card-img-top">
+                <div class="card-body">
+                    <p><strong>7329 Likes</strong></p>
+                    <p>This is an example of a very good photo</p>
+                </div>
+            </div>
+        </div>
+
+       
+        <div class="col">
+            <div class="card">
+                <img src="https://imgs.search.brave.com/-to2gSNsIS5n_oXP9cxK_qYNNlntpVYFd2O7lob9aMk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTE0/Njc1NTEzNy9waG90/by9sb25kb24tdW5p/dGVkLWtpbmRvbS10/aGUta29lbmlnc2Vn/Zy1hZ2VyYS1vbmUt/MS1zZWVuLWluLWxv/bmRvbi1lbmdsYW5k/LXRoZS1uYW1lLW9u/ZS0xLWNvbWVzLmpw/Zz9zPTYxMng2MTIm/dz0wJms9MjAmYz1Q/M1B3RDUwem85alFQ/Z1JtdHNaUWpZQk1T/d1A2Sk1xS1FsVmpf/ZGNrbGRnPQ" class="card-img-top">
+                <div class="card-body">
+                    <p><strong>6589 Likes</strong></p>
+                    <p>This is an example of a very good photo</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>  
+
+</body>
+</html>
